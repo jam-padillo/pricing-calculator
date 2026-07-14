@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Pricing Calculator</title>
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<main>
+
+    <section class="pricing-calculator">
+
+        <div class="pricing-calculator__container">
+
+            <!-- Header -->
+            <header class="pricing-calculator__header">
+
+                <h1 class="pricing-calculator__title">
+                    Choose Your Plan
+                </h1>
+
+                <p class="pricing-calculator__description">
+                    Scale your business with flexible pricing.
+                </p>
+
+            </header>
+
+            <!-- Billing Tabs -->
+            <div
+                class="pricing-calculator__billing"
+                role="tablist"
+            >
+
+                <button
+                    class="pricing-calculator__tab pricing-calculator__tab--active"
+                    role="tab"
+                    aria-selected="true"
+                    data-billing="monthly"
+                >
+                    Monthly
+                </button>
+
+                <button
+                    class="pricing-calculator__tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-billing="annual"
+                >
+                    Annual
+                </button>
+
+            </div>
+
+            <!-- Slider -->
+            <div class="pricing-calculator__slider">
+
+                <label
+                    class="pricing-calculator__label"
+                    for="pricing-slider"
+                >
+                    Number of Users
+                </label>
+
+                <input
+                    id="pricing-slider"
+                    class="pricing-calculator__range"
+                    type="range"
+                    min="0"
+                    max="4"
+                    step="1"
+                    value="0"
+                >
+
+                <div class="pricing-calculator__slider-value">
+                    <span id="user-count">10 Users</span>
+                </div>
+
+            </div>
+
+            <!-- Price Display -->
+            <div class="pricing-calculator__price">
+
+                <span class="pricing-calculator__currency">$</span>
+
+                <span
+                    id="price"
+                    class="pricing-calculator__amount"
+                >
+                    29
+                </span>
+
+                <span
+                    id="billing-period"
+                    class="pricing-calculator__period"
+                >
+                    /month
+                </span>
+
+            </div>
+
+            <!-- Cards -->
+            <div class="pricing-calculator__cards">
+
+                <article class="pricing-card">
+
+                    <h2 class="pricing-card__title">
+                        Starter
+                    </h2>
+
+                    <p class="pricing-card__description">
+                        Perfect for individuals.
+                    </p>
+
+                    <ul class="pricing-card__list">
+
+                        <li class="pricing-card__item">
+                            ✓ Unlimited Projects
+                        </li>
+
+                        <li class="pricing-card__item">
+                            ✓ Email Support
+                        </li>
+
+                        <li class="pricing-card__item">
+                            ✓ Analytics
+                        </li>
+
+                    </ul>
+
+                    <button class="pricing-card__button">
+                        Get Started
+                    </button>
+
+                </article>
+
+                <article class="pricing-card pricing-card--recommended">
+
+                    <h2 class="pricing-card__title">
+                        Professional
+                    </h2>
+
+                    <p class="pricing-card__description">
+                        Best value for growing teams.
+                    </p>
+
+                    <ul class="pricing-card__list">
+
+                        <li class="pricing-card__item">
+                            ✓ Everything in Starter
+                        </li>
+
+                        <li class="pricing-card__item">
+                            ✓ Priority Support
+                        </li>
+
+                        <li class="pricing-card__item">
+                            ✓ Team Management
+                        </li>
+
+                    </ul>
+
+                    <button class="pricing-card__button">
+                        Choose Plan
+                    </button>
+
+                </article>
+
+                <article class="pricing-card">
+
+                    <h2 class="pricing-card__title">
+                        Enterprise
+                    </h2>
+
+                    <p class="pricing-card__description">
+                        Advanced features for large organizations.
+                    </p>
+
+                    <ul class="pricing-card__list">
+
+                        <li class="pricing-card__item">
+                            ✓ Dedicated Manager
+                        </li>
+
+                        <li class="pricing-card__item">
+                            ✓ SLA Support
+                        </li>
+
+                        <li class="pricing-card__item">
+                            ✓ Custom Integrations
+                        </li>
+
+                    </ul>
+
+                    <button class="pricing-card__button">
+                        Contact Sales
+                    </button>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="js/pricing-data.js"></script>
+<script src="js/pricing-calculator.js"></script>
+
+</body>
+</html>
